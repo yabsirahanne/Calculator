@@ -1,3 +1,4 @@
+console.log(firstNumber, currentOperator, secondNumber);
 function add(a, b) {
   return a + b;
 }
